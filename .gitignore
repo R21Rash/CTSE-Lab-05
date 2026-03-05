@@ -1,0 +1,56 @@
+# === Java / Maven (all modules) ===
+target/
+*/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper (keep jar if you add wrapper)
+.mvn/wrapper/maven-wrapper.jar
+
+# === Logs ===
+logs/
+*.log
+*.out
+*.err
+
+# === Spring Boot ===
+spring.log
+
+# === IDE: IntelliJ / STS / Eclipse ===
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# === IDE: VS Code ===
+.vscode/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Temp files ===
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# === Local env / secrets files (keep example files tracked) ===
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-dev.yml
+application-dev.yaml
